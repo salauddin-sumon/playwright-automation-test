@@ -14,15 +14,15 @@ I used the Page Object Model (POM) to organize the code and keep page-related ac
 
 ## Project Structure
 
-text
+```text
 automation-exercise-playwright/
-├── pages/             
-├── tests/             
-├── test-data/         
+├── pages/             # Page classes and locators
+├── tests/             # Test cases
+├── test-data/         # Test data
 ├── playwright.config.js
 ├── package.json
 └── README.md
-
+```
 
 ## What I Tested
 
@@ -54,45 +54,45 @@ Some of the scenarios include:
 
 Clone the repository:
 
-bash
-git clone [YOUR_REPOSITORY_URL](https://github.com/salauddin-sumon/playwright-automation-test)
-
+```bash
+git clone (https://github.com/salauddin-sumon/playwright-automation-test)
+```
 
 Go to the project directory:
 
-bash
+```bash
 cd automation-exercise-playwright
-
+```
 
 Install dependencies:
 
-bash
+```bash
 npm install
-
+```
 
 Run all tests:
 
-bash
+```bash
 npx playwright test
-
+```
 
 Run a specific test file:
 
-bash
+```bash
 npx playwright test tests/login.spec.js
-
+```
 
 Run tests with the browser visible:
 
-bash
+```bash
 npx playwright test --headed
-
+```
 
 View the HTML report:
 
-bash
+```bash
 npx playwright show-report
-
+```
 
 ## Latest Test Results
 
